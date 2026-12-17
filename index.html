@@ -1,950 +1,341 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mohammed Abdul Haq — Biomedical Engineer</title>
-  <meta name="description" content="Mohammed Abdul Haq — B.Tech Biomedical Engineering, MIT Manipal. Medical imaging, wearable sensing and the mathematics underneath both.">
-  <meta name="theme-color" content="#06080a">
-  <meta property="og:title" content="Mohammed Abdul Haq — Biomedical Engineer">
-  <meta property="og:description" content="B.Tech Biomedical Engineering, MIT Manipal. MRI systems, embedded sensing, engineering mathematics.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://abdulhaq7378-hash.github.io/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2306080a'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23e9e6df' stroke-width='1.6'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ff5a3c'/%3E%3C/svg%3E">
-  <noscript><style>.loader{display:none!important}body{overflow:auto!important}[data-reveal]{opacity:1!important;transform:none!important}</style></noscript>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Abdul Haq</title>
+<meta name="description" content="Biomedical engineering student at MIT Manipal. Projects, websites, internships and certificates.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Caveat:wght@600&family=Libre+Franklin:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- boot / calibration screen -->
-  <div class="loader" id="loader" aria-hidden="true">
-    <div class="loader__panel loader__panel--top"></div>
-    <div class="loader__panel loader__panel--bot"></div>
-    <div class="loader__ui mono">
-      <span class="loader__label" id="ldLabel">Calibrating</span>
-      <span class="loader__num" id="ldNum">000</span>
-      <span class="loader__unit">/ 100</span>
-    </div>
-    <div class="loader__scan" id="ldScan"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <a class="bar__me" href="#top">Mohammed Abdul Haq</a>
+  <nav class="bar__nav">
+    <a href="#websites">Websites</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn--sm" href="docs/mohammed-abdul-haq-cv.pdf">My CV</a>
+</header>
+
+<main id="main">
+
+<!-- ============================ HERO ============================ -->
+<section class="hero" id="top">
+  <p class="hand hero__hi">hi, my name is</p>
+
+  <div class="hero__plate">
+    <h1>Mohammed<span>Abdul Haq</span></h1>
   </div>
 
-  <div class="grain" aria-hidden="true"></div>
-  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span><span class="cursor__label" id="cursorLabel"></span></div>
+  <p class="hero__line">I study biomedical engineering at MIT Manipal, and I build
+  software for clinics and small businesses.</p>
 
-  <header class="nav" id="nav">
-    <a class="nav__mark" href="#top" aria-label="Back to top">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="9.5"/><circle cx="16" cy="16" r="3.2" class="f"/></svg>
-      <span>Abdul Haq</span>
-    </a>
-    <nav class="nav__links" aria-label="Sections">
-      <a href="#profile">Profile</a>
-      <a href="#internship">Internship</a>
-      <a href="#guardianband">GuardianBand</a>
-      <a href="#work">Work</a>
-      <a href="#credentials">Credentials</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="nav__right">
-      <span class="nav__clock mono" id="clock">Manipal · --:--</span>
-      <a class="nav__cv mono" href="docs/mohammed-abdul-haq-cv.pdf" target="_blank" rel="noopener" download="Mohammed-Abdul-Haq-CV.pdf">CV <i>&darr;</i></a>
-      <a class="nav__cta" href="#contact"><i></i>Open to internships</a>
-      <button class="nav__menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu"><span></span><span></span></button>
-    </div>
-  </header>
+  <p class="hero__do">
+    <a class="btn" href="#websites">See what I have built</a>
+    <a class="btn btn--ghost" href="mailto:abdulhaq7378@gmail.com">Write to me</a>
+  </p>
 
-  <div class="mnav" id="mnav" hidden>
-    <nav aria-label="Sections">
-      <a href="#profile"><span class="mono">01</span>Profile</a>
-      <a href="#internship"><span class="mono">02</span>Internship</a>
-      <a href="#guardianband"><span class="mono">03</span>GuardianBand</a>
-      <a href="#work"><span class="mono">04</span>Work</a>
-      <a href="#credentials"><span class="mono">05</span>Credentials</a>
-      <a href="#contact"><span class="mono">07</span>Contact</a>
-    </nav>
-    <p class="mnav__foot mono"><a href="docs/mohammed-abdul-haq-cv.pdf" target="_blank" rel="noopener" download="Mohammed-Abdul-Haq-CV.pdf">Download CV &darr;</a></p>
-    <p class="mnav__foot mono"><i></i>Open to internships · <a href="mailto:abdulhaq7378@gmail.com">abdulhaq7378@gmail.com</a></p>
+  <!-- Real work, not stock pictures. When Abdul sends a portrait it goes in
+       place of the first card and the rest shift along. -->
+  <figure class="snap snap--a">
+    <img src="assets/web-nauvari.jpg" alt="The Nauvari home page" width="1280" height="800">
+    <figcaption>Nauvari, live this year</figcaption>
+  </figure>
+  <figure class="snap snap--b">
+    <img src="assets/hms-live.jpg" alt="Sign in page of the hospital management system" width="1440" height="900">
+    <figcaption>the clinic system</figcaption>
+  </figure>
+  <figure class="snap snap--c">
+    <img src="assets/guardianband-notes.png" alt="A page of my handwritten GuardianBand notes" width="1375" height="760">
+    <figcaption>my own notes</figcaption>
+  </figure>
+
+  <span class="tag tag--a">Manipal, India</span>
+  <span class="tag tag--b">third year</span>
+  <span class="stamp">open to <br>internships</span>
+</section>
+
+<!-- ============================ STRIP ============================ -->
+<div class="strip" aria-hidden="true">
+  <div class="strip__run">
+    <span>MRI and medical imaging</span><i></i>
+    <span>Medical devices</span><i></i>
+    <span>React and TypeScript</span><i></i>
+    <span>Python</span><i></i>
+    <span>Shopify</span><i></i>
+    <span>Signal processing</span><i></i>
+    <span>MRI and medical imaging</span><i></i>
+    <span>Medical devices</span><i></i>
+    <span>React and TypeScript</span><i></i>
+    <span>Python</span><i></i>
+    <span>Shopify</span><i></i>
+    <span>Signal processing</span><i></i>
+  </div>
+</div>
+
+<!-- ============================ WEBSITES ============================ -->
+<section class="sec" id="websites">
+  <p class="hand eyebrow">work I was paid for</p>
+  <h2>Websites</h2>
+  <p class="sec__note">I build these with a partner, who brings in the clients and
+  handles them.</p>
+
+  <div class="cards">
+
+    <article class="card card--green">
+      <div class="card__pic">
+        <a href="https://nauvari.in"><img src="assets/web-nauvari.jpg" alt="Nauvari home page" width="1280" height="800" loading="lazy"></a>
+      </div>
+      <p class="card__meta"><span class="num">01</span><span class="chip">Live</span><span class="yr">2026</span></p>
+      <h3>Nauvari</h3>
+      <p>Online store for a Himroo and Paithani textile brand in Aurangabad, built on Shopify.</p>
+      <p class="card__go"><a href="https://nauvari.in">nauvari.in</a></p>
+    </article>
+
+    <article class="card card--butter">
+      <div class="card__pic">
+        <a href="https://alkeram-website.vercel.app/"><img src="assets/web-alkeram.jpg" alt="AlKeram AlArabia home page" width="1280" height="800" loading="lazy"></a>
+      </div>
+      <p class="card__meta"><span class="num">02</span><span class="chip">Live</span><span class="yr">2026</span></p>
+      <h3>AlKeram AlArabia</h3>
+      <p>Website for a company that supplies medical equipment and fits out hospitals in the
+      Middle East. Every page is in English and Arabic. It is waiting for its own domain.</p>
+      <p class="card__go"><a href="https://alkeram-website.vercel.app/">Open the site</a></p>
+    </article>
+
+    <article class="card card--sand">
+      <div class="card__pic">
+        <a href="https://nomad-media-studio.netlify.app/"><img src="assets/web-nomad.jpg" alt="Nomad Media work page" width="1280" height="800" loading="lazy"></a>
+      </div>
+      <p class="card__meta"><span class="num">03</span><span class="chip">Prototype</span><span class="yr">2026</span></p>
+      <h3>Nomad Media</h3>
+      <p>Website for a digital marketing agency in Aurangabad. Their reels sit on a wall you
+      can drag around.</p>
+      <p class="card__go"><a href="https://nomad-media-studio.netlify.app/">See the prototype</a></p>
+    </article>
+
+    <article class="card card--green">
+      <div class="card__pic">
+        <a href="https://abdulhaq7378-hash.github.io/deccan-trails/"><img src="assets/web-travel.jpg" alt="Deccan Trails home page" width="1280" height="800" loading="lazy"></a>
+      </div>
+      <p class="card__meta"><span class="num">04</span><span class="chip">Under construction</span><span class="yr">2026</span></p>
+      <h3>Deccan Trails</h3>
+      <p>Made for a tours business in Aurangabad. Deccan Trails is a name I made up for the
+      prototype, and the prices in it are samples. It is still under construction.</p>
+      <p class="card__go"><a href="https://abdulhaq7378-hash.github.io/deccan-trails/">Open the site</a></p>
+    </article>
+
+    <article class="card card--butter card--wide">
+      <div class="card__pic">
+        <a href="https://abdulhaq7378-hash.github.io/ferea-coffee/"><img src="assets/web-ferea.jpg" alt="Ferea Coffee home page" width="1280" height="800" loading="lazy"></a>
+      </div>
+      <p class="card__meta"><span class="num">05</span><span class="chip">Sample</span><span class="yr">Sep 2026</span></p>
+      <h3>Ferea Coffee</h3>
+      <p>A sample site for a cafe that does not exist. I made it to show cafes in Manipal what
+      their own site could look like.</p>
+      <p class="card__go">
+        <a href="https://abdulhaq7378-hash.github.io/ferea-coffee/">Open the site</a>
+      </p>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============================ PROJECTS ============================ -->
+<section class="sec sec--dark" id="projects">
+  <p class="hand eyebrow">things I made because I wanted to</p>
+  <h2>Projects</h2>
+
+  <div class="cards">
+
+    <article class="card card--sand">
+      <div class="card__pic">
+        <a href="https://national-clinic-hms.onrender.com/"><img src="assets/hms-live.jpg" alt="Sign in page of the hospital management system" width="1440" height="900" loading="lazy"></a>
+      </div>
+      <p class="card__meta"><span class="num">01</span><span class="chip">Prototype</span><span class="yr">Apr 2026 to now</span></p>
+      <h3>Hospital management system</h3>
+      <p>For National Clinic in Aurangabad. It covers patient records, OPD appointments,
+      pharmacy, lab reports, beds and billing, with separate logins for the administrator,
+      doctors and staff.</p>
+      <p>Made with React, TypeScript, Express and MongoDB. It only has demo data, never real
+      patients. The first load can take a minute because the free server goes to sleep.</p>
+      <p class="card__go">
+        <a href="https://national-clinic-hms.onrender.com/">Open the prototype</a>
+      </p>
+    </article>
+
+    <article class="card card--green">
+      <div class="card__pic">
+        <img src="assets/pathfinder.png" alt="Chart of the damaged sensor data, with the missing parts in orange" width="1200" height="736" loading="lazy">
+      </div>
+      <p class="card__meta"><span class="num">02</span><span class="chip">Hackathon</span><span class="yr">Nov 2026</span></p>
+      <h3>PathFinder</h3>
+      <p>Our entry for the Samsung PRISM XR Hackathon, made with Nadir Hussain. It is a Python
+      program that takes motion sensor data full of noise, spikes and missing parts, and works
+      out how the device moved.</p>
+      <p>The memory limit was 8 MB. Ours uses under 3 MB, with only the Python standard
+      library. On our main test the position was off by about 4 metres.</p>
+      <p class="card__go card__go--none">Code kept private</p>
+    </article>
+
+    <article class="card card--butter">
+      <div class="card__pic card__pic--phone">
+        <a href="https://abdulhaq7378-hash.github.io/momentum/"><img src="assets/momentum-new.jpg" alt="Momentum home screen on a phone" width="780" height="1688" loading="lazy"></a>
+      </div>
+      <p class="card__meta"><span class="num">03</span><span class="chip">Live</span><span class="yr">Aug 2026 to now</span></p>
+      <h3>Momentum</h3>
+      <p>A planning app I made for myself: tasks, habits, a focus timer, food and money. It
+      installs on a phone and works without internet, and your data stays on your device.</p>
+      <p>Made with plain HTML, CSS and JavaScript.</p>
+      <p class="card__go">
+        <a href="https://abdulhaq7378-hash.github.io/momentum/">Open the app</a>
+      </p>
+    </article>
+
+    <article class="card card--sand">
+      <div class="card__pic card__pic--scan">
+        <a href="docs/guardianband-concept-report.pdf"><img src="assets/guardianband-notes.png" alt="First page of my handwritten GuardianBand notes" width="1375" height="760" loading="lazy"></a>
+      </div>
+      <p class="card__meta"><span class="num">04</span><span class="chip">Paused</span><span class="yr">Summer 2026</span></p>
+      <h3>GuardianBand</h3>
+      <p>An idea for a wristband that tells the family when an elderly person falls. I have only
+      done the early research. Choosing the parts and building it are still to come.</p>
+      <p class="card__go"><a href="docs/guardianband-concept-report.pdf">Read my notes, PDF, 5 MB</a></p>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============================ ABOUT ============================ -->
+<section class="sec about" id="about">
+  <div class="note">
+    <p class="hand note__t">about me</p>
+    <p>I am a third year biomedical engineering student at MIT Manipal. In summer 2026 I spent
+    a month in the MRI department of a diagnostic centre in Aurangabad, my home town.</p>
+    <p>I also build software. So far that is a hospital management system for a clinic, a
+    Python program that cleans up bad sensor data, and websites for a few businesses.</p>
+    <p>I am looking for an internship in healthcare technology, medical devices or software.</p>
+    <p class="hand note__sign">Abdul</p>
   </div>
 
-  <main id="main">
+  <div class="doing">
+    <h2>What I work on</h2>
+    <ul class="doing__list">
+      <li><span>Medical imaging</span><em>MRI, CT, ultrasound</em></li>
+      <li><span>Clinical software</span><em>records, OPD, billing</em></li>
+      <li><span>Sensor and signal work</span><em>Python, filtering</em></li>
+      <li><span>Websites for businesses</span><em>React, Shopify</em></li>
+    </ul>
+    <p class="doing__ps hand">and I am still learning the rest</p>
+  </div>
+</section>
 
-    <!-- ================= HERO (unchanged) ================= -->
-    <section class="hero" id="top">
-      <canvas class="hero__field" id="field" aria-hidden="true"></canvas>
-      <div class="hero__fallback" aria-hidden="true"></div>
+<!-- ============================ EXPERIENCE ============================ -->
+<section class="sec" id="experience">
+  <p class="hand eyebrow">where I have been</p>
+  <h2>Experience</h2>
 
-      <div class="hero__inner">
-        <p class="hero__eyebrow mono" data-hero>
-          <span>Biomedical engineering</span><span class="sep">/</span><span>Medical imaging</span><span class="sep">/</span><span>Embedded sensing</span>
+  <div class="rows">
+
+    <div class="row">
+      <p class="row__when">Jun to Jul 2026</p>
+      <div class="row__body">
+        <h3>MRI department intern, Sahyadri Diagnostic Centre, Aurangabad</h3>
+        <p>The centre has a 3 Tesla MRI, CT, X-ray, ultrasound and CBCT. I followed patients
+        from screening to the scan, learned how the magnet, gradient coils and RF coils work,
+        and helped with scans under the staff.</p>
+        <p class="row__go"><a href="docs/sahyadri-mri-internship-certificate.jpg">Certificate</a></p>
+      </div>
+    </div>
+
+    <div class="row">
+      <p class="row__when">Jul to Oct 2026</p>
+      <div class="row__body">
+        <h3>Medical coding training, Aenexz Tech</h3>
+        <p>Classes on ICD-10 and CPT, the codes used for diagnoses and procedures. I did 12
+        assignments and scored 90% or above in each. It was training, not a project.</p>
+        <p class="row__go">
+          <a href="docs/aenexz-medical-coding-training.pdf">Training certificate</a>
+          <a href="docs/aenexz-medical-coding-internship.pdf">Internship certificate</a>
         </p>
-        <h1 class="hero__title">
-          <span class="line"><span class="split" data-split>Mohammed</span></span>
-          <span class="line"><span class="split" data-split>Abdul Haq</span></span>
-        </h1>
-        <div class="hero__foot">
-          <p class="hero__lede" data-hero>
-            Third-year B.Tech at MIT Manipal. I work where physiology meets hardware —
-            the physics inside a scanner, and the sensor on a wrist that knows when something has gone wrong.
-          </p>
-          <div class="hero__meta mono" data-hero>
-            <span>Manipal, IN</span>
-            <span>13.35° N · 74.79° E</span>
-            <span class="hero__scroll"><i></i>Scroll</span>
-          </div>
-        </div>
       </div>
-
-      <p class="hero__side mono" aria-hidden="true">B.Tech Biomedical Engineering — Manipal Institute of Technology — 2024 / 2028</p>
-
-      <div class="ticker" aria-hidden="true">
-        <div class="ticker__track" id="ticker">
-          <span>MRI systems</span><span>Wearable sensing</span><span>Embedded C</span><span>Engineering mathematics</span><span>Imaging workflow</span><span>Interface design</span><span>Aerospace</span><span>Signal processing</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= PROFILE ================= -->
-    <section class="sec profile" id="profile">
-      <div class="wrap sec__grid">
-        <aside class="sec__aside">
-          <span class="idx mono">01</span>
-          <h2 class="sec__label">Profile</h2>
-        </aside>
-        <div class="sec__body">
-          <p class="statement" data-words>
-            Medicine is full of instruments that turn physics into decisions. I want to be the engineer who understands both ends of that chain — the coil and the clinician. I trained inside a 3&nbsp;Tesla MRI department, began researching a fall detection wearable, and in between I keep the mathematics sharp and ship interfaces people actually use.
-          </p>
-        </div>
-      </div>
-
-      <!-- bento: facts that do not appear on the timeline -->
-      <div class="wrap">
-        <div class="bento">
-          <article class="tile tile--score" data-reveal>
-            <span class="tile__k mono">NPTEL · IIT Madras · Jul–Oct 2026</span>
-            <div class="score">
-              <svg viewBox="0 0 200 200" aria-hidden="true"><circle class="trk" cx="100" cy="100" r="84" fill="none" stroke-width="12"/><circle class="val" cx="100" cy="100" r="84" fill="none" stroke-width="12" pathLength="100" data-ring="96"/></svg>
-              <div class="score__num"><b data-count="96">96</b><small>/ 100</small></div>
-            </div>
-            <h3>Matrix Computation and its Applications</h3>
-            <dl class="score__parts">
-              <div><dt class="mono">Assignments</dt><dd>25 / 25</dd></div>
-              <div><dt class="mono">Proctored exam</dt><dd>70.5 / 75</dd></div>
-              <div><dt class="mono">Standing</dt><dd>Top 1% of 364 certified</dd></div>
-            </dl>
-          </article>
-
-          <article class="tile tile--lang" data-reveal>
-            <span class="tile__k mono">Languages</span>
-            <b class="tile__big">4</b>
-            <ul class="langs">
-              <li><span>English</span><em class="mono">Professional</em></li>
-              <li><span>Hindi</span><em class="mono">Native</em></li>
-              <li><span>Urdu</span><em class="mono">Native</em></li>
-              <li><span>Marathi</span><em class="mono">Conversational</em></li>
-            </ul>
-          </article>
-
-          <article class="tile tile--place" data-reveal>
-            <span class="tile__k mono">Based in</span>
-            <i class="tile__pulse" aria-hidden="true"></i>
-            <h3 class="tile__place">Manipal, Karnataka</h3>
-            <b class="tile__time mono" id="placeTime">--:--</b>
-            <p class="tile__meta mono">IST · 13.35° N, 74.79° E<br>Happy to relocate</p>
-          </article>
-
-          <article class="tile tile--space" data-reveal>
-            <span class="tile__k mono">ISRO × Hack2skill</span>
-            <svg class="orbit" viewBox="0 0 220 180" aria-hidden="true">
-              <ellipse cx="110" cy="92" rx="92" ry="34" fill="none" stroke="rgba(233,230,223,.18)" transform="rotate(-18 110 92)"/>
-              <ellipse cx="110" cy="92" rx="62" ry="22" fill="none" stroke="rgba(233,230,223,.1)" transform="rotate(-18 110 92)"/>
-              <circle cx="110" cy="92" r="20" fill="#10141a" stroke="#e9e6df" stroke-width="1.2"/>
-              <path d="M92 86c10 4 26 4 36 0" stroke="rgba(233,230,223,.35)" fill="none"/>
-              <circle r="5" fill="#ff5a3c"><animateMotion dur="7s" repeatCount="indefinite" path="M22.5 120.4 A92 34 -18 1 1 197.5 63.6 A92 34 -18 1 1 22.5 120.4"/></circle>
-            </svg>
-            <h3>Bharatiya Antariksh Hackathon 2026</h3>
-            <p class="tile__meta mono">Idea submission · national space-innovation challenge</p>
-          </article>
-
-          <article class="tile tile--interests" data-reveal>
-            <span class="tile__k mono">Drawn to</span>
-            <ul class="chips">
-              <li>Magnetic resonance imaging</li><li>Biomedical instrumentation</li><li>Medical image processing</li><li>Wearable sensing</li><li>AI in diagnostics</li><li>Aeronautics</li><li>Interface design</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-
-      <!-- degree timeline: dated milestones only -->
-      <div class="wrap tl" id="timeline">
-        <header class="tl__head">
-          <div>
-            <span class="idx mono">Timeline</span>
-            <h3>Four years. Three in.</h3>
-          </div>
-          <p class="mono tl__range">Jul 2024 → 2028</p>
-        </header>
-
-        <div class="tl__rail" aria-hidden="true">
-          <div class="tl__line"></div>
-          <div class="tl__fill" style="--to:55.2%"></div>
-          <span class="tl__dot" style="--x:.4%"></span>
-          <span class="tl__dot" style="--x:44.8%"></span>
-          <span class="tl__span" style="--a:49.4%;--b:51.4%"><em class="mono">MRI internship</em></span>
-          <span class="tl__now" style="--x:55.2%"><em class="mono">You are here</em></span>
-          <span class="tl__tick mono first" style="--x:0%">Jul 2024</span>
-          <span class="tl__tick mono" style="--x:25%">Jul 2025</span>
-          <span class="tl__tick mono" style="--x:50%">Jul 2026</span>
-          <span class="tl__tick mono" style="--x:75%">Jul 2027</span>
-          <span class="tl__tick mono last" style="--x:100%">2028</span>
-        </div>
-
-        <ol class="tl__years">
-          <li class="yr done">
-            <h4>Year 1 <span class="mono">2024–25</span></h4>
-            <ul class="ev">
-              <li><time class="mono">Jul 2024</time><b>Joined MIT Manipal</b><span>B.Tech Biomedical Engineering</span></li>
-              <li><time class="mono">First year</time><b>IE Aerospace</b><span>Joined as working committee</span></li>
-            </ul>
-          </li>
-          <li class="yr done">
-            <h4>Year 2 <span class="mono">2025–26</span></h4>
-            <ul class="ev">
-              <li><time class="mono">Second year</time><b>Promoted to management committee</b><span>IE Aerospace</span></li>
-              <li><time class="mono">Apr 2026</time><b>NPTEL Top 1% certificate</b><span>Awarded</span></li>
-              <li><time class="mono">Summer 2026</time><b>Researched GuardianBand</b><span>Early research into a fall detection wearable</span></li>
-              <li><time class="mono">Apr 2026</time><b>Started a hospital management system</b><span>National Clinic, Aurangabad</span></li>
-              <li class="hi"><time class="mono">22 Jun – 21 Jul 2026</time><b>MRI internship</b><span>Sahyadri Diagnostic Centre · one month</span></li>
-            </ul>
-          </li>
-          <li class="yr now">
-            <h4>Year 3 <span class="mono">2026–27</span> <em class="mono">Now</em></h4>
-            <ul class="ev">
-              <li class="hi"><time class="mono">Sep 2026</time><b>Launched Feréa Coffee House</b><span>Café website, live on GitHub Pages</span></li>
-              <li class="hi"><time class="mono">Sep 2026</time><b>Hospital management prototype online</b><span>National Clinic, Aurangabad · being refined</span></li>
-              <li><time class="mono">Oct 2026</time><b>NPTEL Matrix Computation · 96%</b><span>12 weeks · 4 credits</span></li>
-              <li><time class="mono">Oct 2026</time><b>MathWorks deep learning for image applications</b><span>MATLAB learning path</span></li>
-              <li><time class="mono">Nov 2026</time><b>Siemens Healthineers Atellica training</b><span>Analyser hardware, sample handler, software, field update</span></li>
-            </ul>
-          </li>
-          <li class="yr future">
-            <h4>Year 4 <span class="mono">2027–28</span></h4>
-            <ul class="ev">
-              <li><time class="mono">2028</time><b>Graduation</b><span>B.Tech Biomedical Engineering</span></li>
-            </ul>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ================= INTERNSHIP ================= -->
-    <section class="sec intern" id="internship">
-      <div class="intern__stage" id="internStage">
-        <div class="wrap intern__grid">
-          <div class="intern__left">
-            <div class="intern__head">
-              <span class="idx mono">02 <em>/ Internship</em></span>
-              <h2 class="sec__title">Inside a<br>3&nbsp;Tesla scanner.</h2>
-              <p class="intern__role mono">MRI Department · Sahyadri Diagnostic Centre, Aurangabad<br>22 Jun – 21 Jul 2026</p>
-            </div>
-
-            <div class="deck" id="deck">
-              <article class="note">
-                <header><span class="mono note__k">Hardware</span><span class="mono note__n">1 / 4</span></header>
-                <h3>Magnet &amp; system components</h3>
-                <ul class="note__body">
-                  <li>Superconducting magnet, shim system and cooling</li>
-                  <li>Gradient coils that encode position</li>
-                  <li>RF coils that transmit and receive</li>
-                  <li>Identified in situ on an installed Siemens 3&nbsp;T system</li>
-                </ul>
-              </article>
-              <article class="note">
-                <header><span class="mono note__k">Workflow</span><span class="mono note__n">2 / 4</span></header>
-                <h3>From patient to image</h3>
-                <ul class="note__body">
-                  <li>Patient screening and handling</li>
-                  <li>Positioning on the table</li>
-                  <li>Protocol selection and acquisition</li>
-                  <li>Archival and transfer of studies</li>
-                </ul>
-              </article>
-              <article class="note">
-                <header><span class="mono note__k">Safety &amp; QA</span><span class="mono note__n">3 / 4</span></header>
-                <h3>Keeping the room safe</h3>
-                <ul class="note__body">
-                  <li>MR safety zoning and ferromagnetic screening</li>
-                  <li>Quality-assurance routines</li>
-                  <li>Preventive maintenance schedules</li>
-                </ul>
-              </article>
-              <article class="note">
-                <header><span class="mono note__k">Operation</span><span class="mono note__n">4 / 4</span></header>
-                <h3>At the console</h3>
-                <ul class="note__body">
-                  <li>Operation of advanced diagnostic imaging equipment</li>
-                  <li>Under clinical supervision</li>
-                  <li>In a centre also running CT, DR/CR, ultrasound and CBCT</li>
-                </ul>
-              </article>
-            </div>
-            <div class="deck__prog" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
-            <a class="link" href="docs/sahyadri-mri-internship-certificate.jpg" target="_blank" rel="noopener" data-cursor="Open"><span class="mono">Proof</span> Internship completion certificate <i></i></a>
-          </div>
-
-          <figure class="mri" id="mri" data-phase="0" aria-label="Front view of a 3 Tesla MRI scanner with a cutaway of its magnet, gradient and RF coil layers, the patient table, the safety line and the console">
-            <svg viewBox="0 0 820 640" fill="none" stroke-linecap="round" stroke-linejoin="round">
-              <defs>
-                <linearGradient id="mCover" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f1ec"/><stop offset=".55" stop-color="#dcd9d2"/><stop offset="1" stop-color="#b9b6ae"/></linearGradient>
-                <linearGradient id="mSkirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9d9a93"/><stop offset="1" stop-color="#6f6d68"/></linearGradient>
-                <radialGradient id="mDish" cx="50%" cy="45%" r="55%"><stop offset=".6" stop-color="#e7e4de"/><stop offset=".9" stop-color="#c3c0b9"/><stop offset="1" stop-color="#a9a69f"/></radialGradient>
-                <radialGradient id="mBore" cx="50%" cy="46%" r="52%"><stop offset="0" stop-color="#20262b"/><stop offset=".55" stop-color="#0f1316"/><stop offset="1" stop-color="#050607"/></radialGradient>
-                <radialGradient id="mTunnel" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff5a3c" stop-opacity=".22"/><stop offset=".7" stop-color="#ff5a3c" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
-                <linearGradient id="mSteel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c3c8cc"/><stop offset="1" stop-color="#6d7479"/></linearGradient>
-                <linearGradient id="mCol" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a4045"/><stop offset=".5" stop-color="#5a6166"/><stop offset="1" stop-color="#30353a"/></linearGradient>
-                <filter id="mShadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity=".6"/></filter>
-              </defs>
-
-              <!-- safety: 5-gauss line (phase 2) -->
-              <g data-show="2">
-                <ellipse class="gauss" cx="410" cy="300" rx="400" ry="300" stroke="#ff5a3c" stroke-width="1.6" stroke-dasharray="9 8"/>
-                <text x="410" y="628" fill="#ff5a3c" font-family="JetBrains Mono" font-size="12" text-anchor="middle" letter-spacing="1.5">ZONE IV · 5 GAUSS</text>
-              </g>
-
-              <ellipse cx="410" cy="588" rx="300" ry="20" fill="#000" opacity=".55"/>
-
-              <!-- gantry -->
-              <g filter="url(#mShadow)">
-                <rect x="150" y="512" width="520" height="66" rx="18" fill="url(#mSkirt)"/>
-                <rect x="140" y="36" width="540" height="508" rx="150" fill="url(#mCover)"/>
-              </g>
-              <path d="M170 470 Q410 520 650 470" stroke="rgba(0,0,0,.12)" stroke-width="2"/>
-              <circle cx="410" cy="300" r="252" fill="url(#mDish)"/>
-              <circle cx="410" cy="300" r="252" stroke="rgba(0,0,0,.18)" stroke-width="1.5"/>
-              <circle cx="410" cy="300" r="238" stroke="rgba(255,255,255,.7)" stroke-width="1.2"/>
-              <!-- status display + panels -->
-              <rect x="378" y="58" width="64" height="16" rx="8" fill="#15191c"/>
-              <circle cx="392" cy="66" r="3.5" fill="#8fd9a8" class="mri__status"/>
-              <rect x="400" y="63" width="34" height="6" rx="3" fill="#2d343a"/>
-              <g fill="#15191c">
-                <rect x="186" y="262" width="26" height="78" rx="9"/>
-                <rect x="608" y="262" width="26" height="78" rx="9"/>
-              </g>
-              <g fill="#3b4349">
-                <circle cx="199" cy="280" r="5"/><circle cx="199" cy="300" r="5"/><circle cx="199" cy="320" r="5" fill="#ff5a3c"/>
-                <circle cx="621" cy="280" r="5"/><circle cx="621" cy="300" r="5"/><circle cx="621" cy="320" r="5" fill="#ff5a3c"/>
-              </g>
-              <text x="200" y="462" fill="#8c8982" font-family="JetBrains Mono" font-size="12" letter-spacing="2">3.0 T</text>
-
-              <!-- bore -->
-              <circle cx="410" cy="300" r="164" fill="#1b2024"/>
-              <circle cx="410" cy="300" r="160" fill="url(#mBore)"/>
-              <circle cx="410" cy="300" r="128" fill="#07090b" opacity=".55"/>
-              <circle cx="410" cy="300" r="160" fill="url(#mTunnel)"/>
-              <circle class="mri__led" cx="410" cy="300" r="157" stroke="#cfe6ff" stroke-width="2" opacity=".35"/>
-              <circle cx="410" cy="300" r="128" stroke="rgba(255,255,255,.07)"/>
-
-              <!-- cutaway: magnet, gradient and RF layers (phases 0 and 3) -->
-              <g class="cut" data-show="0 3">
-                <path d="M410 40A260 260 0 0 1 670 300L570 300A160 160 0 0 0 410 140Z" fill="#07090b"/>
-                <path d="M410 52A248 248 0 0 1 658 300L654 300A244 244 0 0 0 410 56Z" fill="url(#mSteel)"/>
-                <path d="M410 64A236 236 0 0 1 646 300L616 300A206 206 0 0 0 410 94Z" fill="#12304a"/>
-                <g id="mriWind"></g>
-                <path d="M410 100A200 200 0 0 1 610 300L590 300A180 180 0 0 0 410 120Z" fill="#2a1e15"/>
-                <g class="traces" stroke="#d98a4a" stroke-width="1.6" stroke-dasharray="10 5">
-                  <path d="M410 114A186 186 0 0 1 596 300"/><path d="M410 110A190 190 0 0 1 600 300"/><path d="M410 106A194 194 0 0 1 604 300"/>
-                </g>
-                <path d="M410 124A176 176 0 0 1 586 300L576 300A166 166 0 0 0 410 134Z" fill="#10231b"/>
-                <g id="mriRungs" class="rungs"></g>
-                <path d="M410 134A166 166 0 0 1 576 300L570 300A160 160 0 0 0 410 140Z" fill="#cfccc5"/>
-                <path d="M410 40V140M570 300H670" stroke="rgba(255,255,255,.45)" stroke-width="1.2"/>
-              </g>
-
-              <!-- B0 into the page (phase 0) -->
-              <g data-show="0">
-                <circle class="ripple" cx="410" cy="300" r="34" stroke="rgba(255,90,60,.55)"/>
-                <circle class="ripple r2" cx="410" cy="300" r="34" stroke="rgba(255,90,60,.55)"/>
-                <circle cx="410" cy="300" r="13" stroke="#e9e6df" stroke-width="1.4"/>
-                <circle cx="410" cy="300" r="3.5" fill="#e9e6df"/>
-                <text x="428" y="292" fill="#e9e6df" font-family="JetBrains Mono" font-size="13">B₀</text>
-              </g>
-
-              <!-- laser alignment + isocentre (phase 1) -->
-              <g data-show="1">
-                <path d="M410 146V392M262 300H558" stroke="#ff3b30" stroke-width="1.2" stroke-dasharray="6 5"/>
-                <circle cx="410" cy="300" r="9" stroke="#ff3b30" stroke-width="1.4"/>
-              </g>
-
-              <!-- patient: seen from the foot end (phases 1 and 3) -->
-              <g class="patient" data-show="1 3">
-                <ellipse cx="410" cy="376" rx="84" ry="20" fill="#cfd4d6" opacity=".22" stroke="rgba(233,230,223,.55)"/>
-                <rect x="380" y="322" width="20" height="50" rx="10" fill="#d8d3cb" stroke="#8c877f"/>
-                <rect x="420" y="322" width="20" height="50" rx="10" fill="#d8d3cb" stroke="#8c877f"/>
-                <path d="M336 380Q410 318 484 380" stroke="#e8b44f" stroke-width="6"/>
-                <path d="M336 380Q410 318 484 380" stroke="#0b0d0f" stroke-width="1.5" stroke-dasharray="2 10"/>
-              </g>
-
-              <!-- QA phantom (phase 2) -->
-              <g data-show="2">
-                <rect x="360" y="386" width="100" height="8" rx="3" fill="#6d7479"/>
-                <circle cx="410" cy="346" r="42" fill="rgba(143,217,168,.1)" stroke="#8fd9a8" stroke-width="1.6"/>
-                <circle cx="410" cy="346" r="30" stroke="rgba(143,217,168,.45)"/>
-                <path d="M378 346H442M410 314V378" stroke="rgba(143,217,168,.45)"/>
-                <circle cx="396" cy="334" r="4" fill="#8fd9a8"/><circle cx="424" cy="358" r="6" fill="rgba(143,217,168,.6)"/>
-              </g>
-              <!-- no-metal marker (phase 2) -->
-              <g data-show="2">
-                <circle cx="626" cy="96" r="17" fill="#fff" stroke="#ff3b30" stroke-width="3"/>
-                <path d="M618 90l12 12M630 88a5 5 0 1 0-6 8l-6 6" stroke="#15191c" stroke-width="2"/>
-                <path d="M614 108L638 84" stroke="#ff3b30" stroke-width="3"/>
-              </g>
-
-              <!-- patient table (always) -->
-              <g>
-                <rect x="302" y="392" width="216" height="16" rx="8" fill="#e4e1db"/>
-                <rect x="326" y="408" width="168" height="12" rx="4" fill="#8f8c85"/>
-                <rect x="378" y="420" width="64" height="140" rx="6" fill="url(#mCol)"/>
-                <rect x="322" y="556" width="176" height="18" rx="7" fill="#2c3237"/>
-              </g>
-
-              <!-- leaders -->
-              <g class="leads" stroke="#ff5a3c" stroke-width="1.1">
-                <path data-show="0 3" d="M494 69L512 58H706"/>
-                <path data-show="0" d="M546 126L566 112H706"/>
-                <path data-show="0 3" d="M571 199L600 172H706"/>
-                <path data-show="0 3" d="M576 259L610 232H706"/>
-                <path data-show="1" d="M410 150L440 112H706"/>
-                <path data-show="1" d="M470 352L520 172H706"/>
-                <path data-show="1" d="M419 300L560 232H706"/>
-                <path data-show="1" d="M442 470L540 292H706"/>
-                <path data-show="2" d="M693 88L700 58H706"/>
-                <path data-show="2" d="M643 96L660 112H706"/>
-                <path data-show="2" d="M452 346L560 232H706"/>
-              </g>
-              <g class="leads" data-show="0 1 2 3" fill="#ff5a3c">
-                <circle data-show="0 3" cx="494" cy="69" r="3"/><circle data-show="0" cx="546" cy="126" r="3"/><circle data-show="0 3" cx="571" cy="199" r="3"/><circle data-show="0 3" cx="576" cy="259" r="3"/>
-                <circle data-show="1" cx="410" cy="150" r="3"/><circle data-show="1" cx="470" cy="352" r="3"/><circle data-show="1" cx="419" cy="300" r="3"/><circle data-show="1" cx="442" cy="470" r="3"/>
-                <circle data-show="2" cx="643" cy="96" r="3"/><circle data-show="2" cx="452" cy="346" r="3"/>
-              </g>
-            </svg>
-
-            <ul class="mri__labels mono">
-              <li data-show="0" style="--y:9.06%"><b>Cryostat</b><span>vacuum-insulated steel shell</span></li>
-              <li data-show="0" style="--y:17.5%"><b>Superconducting magnet</b><span>windings in liquid helium</span></li>
-              <li data-show="0" style="--y:26.9%"><b>Gradient coils</b><span>Gx · Gy · Gz — spatial encoding</span></li>
-              <li data-show="0" style="--y:36.25%"><b>RF body coil</b><span>birdcage · transmit and receive</span></li>
-              <li data-show="1" style="--y:17.5%"><b>Laser alignment</b><span>landmark the region of interest</span></li>
-              <li data-show="1" style="--y:26.9%"><b>Receive coil</b><span>placed over the anatomy</span></li>
-              <li data-show="1" style="--y:36.25%"><b>Isocentre</b><span>where the field is most uniform</span></li>
-              <li data-show="1" style="--y:45.6%"><b>Patient table</b><span>moves the patient into the bore</span></li>
-              <li data-show="2" style="--y:9.06%"><b class="acc">5-gauss line</b><span>Zone IV boundary, around the magnet</span></li>
-              <li data-show="2" style="--y:17.5%"><b>Ferromagnetic screening</b><span>nothing metal crosses the line</span></li>
-              <li data-show="2" style="--y:36.25%"><b>QA phantom</b><span>routine image-quality checks</span></li>
-              <li data-show="3" style="--y:9.06%"><b>Magnet</b><span>always at field, even when idle</span></li>
-              <li data-show="3" style="--y:26.9%"><b>Gradients switching</b><span>the knocking you hear</span></li>
-              <li data-show="3" style="--y:36.25%"><b>RF pulses</b><span>excite, then listen</span></li>
-            </ul>
-
-            <ol class="wfchips mono" data-show="1" aria-hidden="true"><li>Screen</li><li>Position</li><li>Protocol</li><li>Acquire</li><li>Archive</li></ol>
-
-            <div class="console" data-show="3" aria-hidden="true">
-              <div class="console__head mono"><span>Console · T2 axial</span><span class="console__live">Acquiring</span></div>
-              <div class="console__body">
-                <div class="console__img"><i></i></div>
-                <dl class="console__meta mono">
-                  <div><dt>TR</dt><dd>4000 ms</dd></div>
-                  <div><dt>TE</dt><dd>90 ms</dd></div>
-                  <div><dt>Slice</dt><dd>12 / 24</dd></div>
-                </dl>
-              </div>
-              <div class="console__bar"><i></i></div>
-              <p class="mono">Illustrative, not patient data</p>
-            </div>
-
-            <figcaption class="mono">Fig. 02 — Front view with a cutaway, simplified. Drawn from what I learned on site.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= GUARDIANBAND ================= -->
-    <section class="sec gb" id="guardianband">
-
-      <!-- part 1: exploded assembly -->
-      <div class="gbx" id="gbx">
-        <div class="wrap gbx__grid">
-          <div class="gbx__text">
-            <span class="idx mono">03 <em>/ Project</em></span>
-            <p class="pill pill--live mono">Early research · paused after summer 2026</p>
-            <h2 class="hz__title">Guardian<br>Band<span class="dot">.</span></h2>
-            <p class="hz__sub">A proposed wearable to alert family after a fall.</p>
-            <p class="mono">Exploratory concept only. Component selection, detection logic and a hardware prototype are future work.</p>
-            <ol class="bom" id="bom">
-              <li><span class="mono">01</span><div><b>Top cover</b> status LEDs · cancel button</div></li>
-              <li><span class="mono">02</span><div><b>Buzzer</b> audible warning</div></li>
-              <li><span class="mono">03</span><div><b>MPU-6050</b> 6-axis IMU over I²C</div></li>
-              <li><span class="mono">04</span><div><b>SIM900A</b> GSM module · SMS</div></li>
-              <li><span class="mono">05</span><div><b>Arduino UNO</b> the controller</div></li>
-              <li><span class="mono">06</span><div><b>Base shell</b> and strap</div></li>
-            </ol>
-            <a class="link" href="docs/guardianband-concept-report.pdf" target="_blank" rel="noopener" data-cursor="Open"><span class="mono">Doc</span> Concept notes <i></i></a>
-          </div>
-          <figure class="gbx__fig">
-            <svg id="gbxSvg" viewBox="0 0 720 660" role="img" aria-label="Exploded view of the GuardianBand wearable with labelled parts"></svg>
-            <figcaption class="mono">Illustrative concept assembly. No hardware prototype has been built yet.</figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <!-- part 2: sideways story -->
-      <div class="hz" id="gbStory">
-        <div class="hz__pin" id="hzPin">
-          <div class="hz__track" id="hzTrack">
-
-            <article class="hz__p hz__p--why">
-              <span class="idx mono">Why it matters</span>
-              <h3 class="hz__h hz__h--big">Help that arrives late turns a fall into an emergency.</h3>
-              <p>People living alone may not get help after a fall, a faint or a medical emergency. GuardianBand is meant for the moments when nobody is watching.</p>
-              <ul class="who">
-                <li><b>Elderly people</b> living alone</li>
-                <li><b>Balance disorders</b> and frequent falls</li>
-                <li><b>Stroke-risk</b> patients</li>
-                <li><b>Home healthcare</b> monitoring</li>
-              </ul>
-              <span class="hz__hint mono"><span class="hz__hint-d">Keep scrolling</span><span class="hz__hint-m">Swipe for more</span> →</span>
-            </article>
-
-            <article class="hz__p hz__p--moves">
-              <span class="idx mono">Movement</span>
-              <h3 class="hz__h">The goal: tell a stumble from a fall.</h3>
-              <div class="moves">
-                <div>
-                  <h4 class="mono moves__ok">Normal · ignore</h4>
-                  <ul><li>Walking</li><li>Sitting and standing</li><li>Lying down on purpose</li><li>Hand and arm movement</li><li>Jumping, or dropping the band</li></ul>
-                </div>
-                <div>
-                  <h4 class="mono moves__bad">Abnormal · act</h4>
-                  <ul><li>Sudden hard falls</li><li>Slipping</li><li>Fainting</li><li>Slow collapse</li><li>Long stillness after a posture change</li></ul>
-                </div>
-              </div>
-            </article>
-
-            <article class="hz__p hz__p--sim">
-              <div class="sim">
-                <div class="sim__head mono">
-                  <span>CH1 · |a| · g</span>
-                  <span id="simState" class="sim__state">Monitoring</span>
-                </div>
-                <canvas id="sim" width="900" height="380"></canvas>
-                <div class="sim__foot mono">
-                  <span>Fig. 03 — Simulated IMU magnitude through one fall event</span>
-                  <span id="simClock">t = 0.00 s</span>
-                </div>
-              </div>
-              <div class="sim__side">
-                <span class="idx mono">Detection</span>
-                <h3 class="hz__h">Possible signals to investigate.</h3>
-                <dl class="cond">
-                  <div><dt class="mono">01</dt><dd>Free-fall dip below <b>0.4 g</b>, then an impact spike above <b>2.5 g</b></dd></div>
-                  <div><dt class="mono">02</dt><dd>Significant change in body orientation from the gyroscope</dd></div>
-                  <div><dt class="mono">03</dt><dd>Stillness, with no recovery movement afterwards</dd></div>
-                  <div><dt class="mono">04</dt><dd>The warning passes without a cancel press</dd></div>
-                </dl>
-                <p class="hz__honest mono">Fig. 03 is an illustrative animation, not recorded data or validated detection logic. Thresholds are examples for future research.</p>
-              </div>
-            </article>
-
-          </div>
-        </div>
-      </div>
-
-      <!-- part 3: live device states -->
-      <div class="gbs" id="gbs" data-state="0">
-        <div class="wrap gbs__grid">
-          <figure class="gbs__fig" aria-hidden="true">
-            <div class="watchwrap">
-              <svg class="watch" viewBox="0 0 360 560">
-                <defs>
-                  <linearGradient id="wStrap" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#101417"/><stop offset=".5" stop-color="#232a2f"/><stop offset="1" stop-color="#101417"/></linearGradient>
-                  <linearGradient id="wCase" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5d666d"/><stop offset=".35" stop-color="#2c3338"/><stop offset=".7" stop-color="#1a1f23"/><stop offset="1" stop-color="#3b4349"/></linearGradient>
-                  <linearGradient id="wBezel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0e10"/><stop offset="1" stop-color="#050607"/></linearGradient>
-                  <radialGradient id="wGlow" cx="50%" cy="50%" r="50%"><stop offset="0" class="w-glowstop" stop-opacity=".55"/><stop offset=".55" class="w-glowstop" stop-opacity=".12"/><stop offset="1" class="w-glowstop" stop-opacity="0"/></radialGradient>
-                  <linearGradient id="wGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".09"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/></linearGradient>
-                  <filter id="wShadow" x="-30%" y="-20%" width="160%" height="140%"><feDropShadow dx="0" dy="30" stdDeviation="26" flood-color="#000" flood-opacity=".75"/></filter>
-                  <clipPath id="wScreen"><rect x="92" y="132" width="176" height="276" rx="56"/></clipPath>
-                </defs>
-
-                <!-- straps -->
-                <rect x="116" y="-10" width="128" height="160" rx="24" fill="url(#wStrap)"/>
-                <rect x="116" y="410" width="128" height="160" rx="24" fill="url(#wStrap)"/>
-                <path d="M128 0V130M232 0V130M128 430V560M232 430V560" stroke="rgba(233,230,223,.1)" stroke-dasharray="4 5"/>
-                <g fill="#07090a"><circle cx="180" cy="478" r="4.5"/><circle cx="180" cy="506" r="4.5"/><circle cx="180" cy="534" r="4.5"/></g>
-
-                <!-- case -->
-                <g filter="url(#wShadow)">
-                  <rect x="72" y="112" width="216" height="316" rx="76" fill="url(#wCase)"/>
-                </g>
-                <rect x="72.5" y="112.5" width="215" height="315" rx="75.5" stroke="rgba(255,255,255,.14)"/>
-                <!-- crown + cancel button -->
-                <rect x="284" y="200" width="16" height="48" rx="7" fill="#4b545a"/>
-                <path d="M288 206V242M292 206V242M296 206V242" stroke="#2b3136" stroke-width="1.2"/>
-                <rect class="w-cancel" x="285" y="276" width="11" height="40" rx="5.5" fill="#ff5a3c"/>
-                <circle class="w-press" cx="291" cy="296" r="12" stroke="#ff8a3c" stroke-width="1.5"/>
-                <!-- bezel + screen -->
-                <rect x="84" y="124" width="192" height="292" rx="64" fill="url(#wBezel)"/>
-                <rect x="92" y="132" width="176" height="276" rx="56" fill="#020304"/>
-
-                <g clip-path="url(#wScreen)">
-                  <circle cx="180" cy="252" r="96" fill="url(#wGlow)" class="w-glow"/>
-                  <text x="180" y="170" fill="#9fa39d" font-family="JetBrains Mono" font-size="12" text-anchor="middle" letter-spacing="1">09:41</text>
-                  <circle cx="180" cy="252" r="56" stroke="rgba(255,255,255,.08)" stroke-width="8"/>
-                  <circle class="w-ring" cx="180" cy="252" r="56" stroke-width="8" stroke-linecap="round" pathLength="100" transform="rotate(-90 180 252)"/>
-                  <circle class="w-wave" cx="180" cy="252" r="56" stroke-width="2"/>
-                  <circle class="w-wave w2" cx="180" cy="252" r="56" stroke-width="2"/>
-
-                  <!-- state icons, all centred on (180, 252) -->
-                  <g class="w-ico w-ico-0" stroke-width="2.6" fill="none">
-                    <path d="M180 232L198 239V252C198 263 190 270 180 274C170 270 162 263 162 252V239Z"/>
-                    <path d="M172 252L178 258L189 246"/>
-                  </g>
-                  <g class="w-ico w-ico-1" stroke-width="2.6" fill="none">
-                    <path d="M158 252H168L173 240L180 266L186 246L190 252H202"/>
-                  </g>
-                  <g class="w-ico w-ico-2" stroke-width="2.6" fill="none">
-                    <path d="M168 262V250C168 243 173 238 180 238C187 238 192 243 192 250V262L196 266H164Z"/>
-                    <path d="M176 270C177 273 183 273 184 270"/>
-                    <path d="M180 234V238"/>
-                  </g>
-                  <g class="w-ico w-ico-3" stroke-width="2.6" fill="none">
-                    <path d="M160 250L200 234L192 272L180 258L172 266V256Z"/>
-                    <path d="M180 258L200 234"/>
-                  </g>
-
-                  <text class="w-label" id="wLabel" x="180" y="340" fill="#e9e6df" font-family="Bricolage Grotesque, sans-serif" font-size="20" font-weight="500" text-anchor="middle">Armed</text>
-                  <text class="w-sub" id="wSub" x="180" y="360" fill="#8a8e88" font-family="JetBrains Mono" font-size="10" text-anchor="middle" letter-spacing=".6">IMU · 50 Hz · all normal</text>
-                  <path class="w-trace w-calm" d="M128 384H148L152 380L156 388L160 384H176L180 381L184 387L188 384H204L208 380L212 388L216 384H232" stroke-width="1.6"/>
-                  <path class="w-trace w-spike" d="M128 384H146L150 386L154 396L158 360L162 392L166 382L170 384H232" stroke-width="1.6"/>
-                </g>
-                <rect x="92" y="132" width="176" height="276" rx="56" fill="url(#wGlass)"/>
-              </svg>
-              <div class="sms"><small class="mono">SMS · GuardianBand</small>Possible fall detected. No response from the wearer. Please check on them now.</div>
-            </div>
-          </figure>
-          <div class="gbs__text">
-            <span class="idx mono">Proposed interaction</span>
-            <h3 class="gbs__title">Four possible states.</h3>
-            <ol class="states" id="states">
-              <li class="on"><span class="mono">State 1</span><b>Armed</b><p>Quietly sampling motion from the IMU. Green light.</p></li>
-              <li><span class="mono">State 2</span><b>Checking</b><p>Something looked like a fall. It watches for recovery movement before doing anything.</p></li>
-              <li><span class="mono">State 3</span><b>Warning</b><p>The buzzer sounds. The wearer has a few seconds to press cancel.</p></li>
-              <li><span class="mono">State 4</span><b>Alert sent</b><p>No cancel. The GSM module texts the predefined contacts.</p></li>
-            </ol>
-          </div>
-        </div>
-      </div>
-
-      <div class="wrap gbnext">
-        <p><span class="pill pill--live mono">Status</span> Early research began during summer break and then paused. I plan to revisit component selection, detection logic and prototyping during winter break.</p>
-        <ul class="chips chips--sm" aria-label="Planned after version one"><li>GPS location in the alert</li><li>Pulse sensing</li><li>Companion app</li><li>Cloud monitoring</li><li>Learned fall classification</li></ul>
-      </div>
-    </section>
-
-    <!-- ================= WORK ================= -->
-    <section class="sec work" id="work">
-      <div class="wrap">
-        <header class="sec__head">
-          <span class="idx mono">04</span>
-          <h2 class="sec__title">Selected work</h2>
-          <p class="sec__note">Designed and built end to end.</p>
-        </header>
-
-        <article class="proj" data-reveal>
-          <a class="stage" href="https://abdulhaq7378-hash.github.io/momentum/" target="_blank" rel="noopener" data-cursor="Open app" data-tilt>
-            <div class="stage__rig">
-              <div class="laptop">
-                <div class="laptop__screen"><img src="assets/momentum.jpg" alt="Momentum dashboard on a laptop" loading="lazy" width="1440" height="900"></div>
-                <div class="laptop__base"></div>
-              </div>
-              <div class="phone"><img src="assets/momentum-phone.jpg" alt="Momentum on a phone" loading="lazy" width="390" height="844"></div>
-            </div>
-          </a>
-          <div class="proj__text">
-            <span class="mono proj__k">Web app · Live</span>
-            <h3>Momentum</h3>
-            <p>A personal planning system: scheduler, habits, focus timer, goals, calendar, finances and a fitness module with an offline calorie estimator. Every chart is hand-built SVG, and data never leaves the user's device.</p>
-            <p class="mono proj__stack">HTML · CSS · JavaScript · GitHub Pages</p>
-            <div class="proj__links">
-              <a class="link" href="https://abdulhaq7378-hash.github.io/momentum/" target="_blank" rel="noopener">Open app <i></i></a>
-              <a class="link" href="https://github.com/abdulhaq7378-hash/momentum" target="_blank" rel="noopener">Source <i></i></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="proj proj--flip" data-reveal>
-          <a class="stage stage--ferea" href="https://abdulhaq7378-hash.github.io/ferea-coffee/" target="_blank" rel="noopener" data-cursor="Visit site" data-tilt>
-            <div class="stage__rig">
-              <div class="laptop laptop--wide">
-                <div class="laptop__screen"><img src="assets/ferea.jpg" alt="Feréa Coffee House website, hero section on a laptop" loading="lazy" width="1440" height="900"></div>
-                <div class="laptop__base"></div>
-              </div>
-            </div>
-          </a>
-          <div class="proj__text">
-            <span class="mono proj__k">Website · Live</span>
-            <h3>Feréa Coffee House</h3>
-            <p>A concept website for a café near End Point Road, Manipal, built to pitch custom sites to local cafés. Menu at Manipal prices, story, reviews and a visit page, designed phone-first.</p>
-            <p class="mono proj__stack">React 19 · Vite · Tailwind 4 · Framer Motion · GitHub Pages</p>
-            <div class="proj__links">
-              <a class="link" href="https://abdulhaq7378-hash.github.io/ferea-coffee/" target="_blank" rel="noopener">Visit site <i></i></a>
-              <a class="link" href="https://github.com/abdulhaq7378-hash/ferea-coffee" target="_blank" rel="noopener">Source <i></i></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="mini mini--wide" data-reveal>
-          <div class="mini__stage mini__stage--hms" data-tilt data-cursor="Open">
-            <div class="stage__rig">
-              <div class="laptop laptop--center">
-                <div class="laptop__screen">
-                  <img src="assets/hms-live.jpg" alt="National Clinic Hospital Management System staff sign-in screen" loading="lazy" width="1440" height="900">
-                </div>
-                <div class="laptop__base"></div>
-              </div>
-            </div>
-          </div>
-          <div class="mini__text">
-            <span class="mono proj__k">Full-stack · Working prototype</span>
-            <h3>Hospital Management System</h3>
-            <p>A working prototype for National Clinic, Aurangabad, covering patient records, OPD appointments, pharmacy, lab reports, inpatient beds and billing. The prototype is online while I refine it around the clinic's workflows and requirements.</p>
-            <p>It includes separate administrator, doctor and staff logins, along with an activity log. The modules and workflows are still being tailored to the hospital.</p>
-            <p class="mono proj__stack">React · TypeScript · Express · MongoDB · npm workspaces</p>
-            <div class="proj__links">
-              <a class="link" href="https://national-clinic-hms.onrender.com/" target="_blank" rel="noopener">View working prototype <i></i></a>
-            </div>
-            <p class="proj__note mono">Demonstration data only, never real patient records. The free instance sleeps when idle, so the first load can take up to a minute. Sign-in details on request.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ================= CREDENTIALS ================= -->
-    <section class="sec creds" id="credentials">
-      <div class="wrap">
-        <header class="sec__head">
-          <span class="idx mono">05</span>
-          <h2 class="sec__title">Credentials</h2>
-          <p class="sec__note">Every document here is the original. Click to open.</p>
-        </header>
-
-        <div class="gauges">
-          <article class="gauge gauge--acc" data-reveal>
-            <div class="gauge__dial">
-              <svg viewBox="0 0 220 124" aria-hidden="true">
-                <path class="trk" d="M18 110A92 92 0 0 1 202 110" stroke-width="14"/>
-                <path class="val" d="M18 110A92 92 0 0 1 202 110" stroke-width="14" pathLength="100" data-ring="96"/>
-              </svg>
-              <div class="gauge__num"><b data-count="96">96</b><small>%</small></div>
-            </div>
-            <div class="gauge__text">
-              <span class="tag tag--acc mono">Gold · Top 1%</span>
-              <h3>Matrix Computation and its Applications</h3>
-              <p>NPTEL · IIT Madras · 12 weeks · 4 credits</p>
-              <p class="mono gauge__roll">Roll no. NPTEL26MA109S967000018</p>
-              <button class="link" type="button" data-lb data-img="assets/cert-m3.jpg" data-doc="docs/nptel-matrix-computation.pdf" data-verify="https://nptel.ac.in/noc" data-title="Matrix Computation and its Applications — NPTEL, IIT Madras">Open certificate <i></i></button>
-            </div>
-          </article>
-          <article class="gauge gauge--acc" data-reveal>
-            <div class="gauge__dial">
-              <svg viewBox="0 0 220 124" aria-hidden="true">
-                <path class="trk" d="M18 110A92 92 0 0 1 202 110" stroke-width="14"/>
-                <path class="val" d="M18 110A92 92 0 0 1 202 110" stroke-width="14" pathLength="100" data-ring="91"/>
-              </svg>
-              <div class="gauge__num"><b data-count="91">91</b><small>%</small></div>
-            </div>
-            <div class="gauge__text">
-              <span class="tag tag--acc mono">Elite + Gold · Top 1%</span>
-              <h3>Advanced Engineering Mathematics</h3>
-              <p>NPTEL · IIT Kharagpur · 12 weeks · 4 credits</p>
-              <p class="mono gauge__roll">Roll no. NPTEL26MA37S990100380</p>
-              <button class="link" type="button" data-lb data-img="assets/cert-math.jpg" data-doc="docs/nptel-advanced-engineering-mathematics.pdf" data-verify="https://nptel.ac.in/noc" data-title="Advanced Engineering Mathematics — NPTEL, IIT Kharagpur">Open certificate <i></i></button>
-            </div>
-          </article>
-          <article class="gauge" data-reveal>
-            <div class="gauge__dial">
-              <svg viewBox="0 0 220 124" aria-hidden="true">
-                <path class="trk" d="M18 110A92 92 0 0 1 202 110" stroke-width="14"/>
-                <path class="val" d="M18 110A92 92 0 0 1 202 110" stroke-width="14" pathLength="100" data-ring="75"/>
-              </svg>
-              <div class="gauge__num"><b data-count="75">75</b><small>%</small></div>
-            </div>
-            <div class="gauge__text">
-              <span class="tag mono">Elite + Silver</span>
-              <h3>Introduction to Electrical Engineering</h3>
-              <p>NPTEL · IIT Madras · 12 weeks · 4 credits</p>
-              <p class="mono gauge__roll">Roll no. NPTEL26EE30S790100005</p>
-              <button class="link" type="button" data-lb data-img="assets/cert-ee.jpg" data-doc="docs/nptel-introduction-to-electrical-engineering.pdf" data-verify="https://nptel.ac.in/noc" data-title="Introduction to Electrical Engineering — NPTEL, IIT Madras">Open certificate <i></i></button>
-            </div>
-          </article>
-        </div>
-
-        <div class="training" data-reveal>
-          <div class="training__head">
-            <span class="idx mono">Vendor and platform training</span>
-            <p>Short manufacturer and platform courses taken on my own time. Listed with their real length, because that is what they are: an introduction to equipment and tools I want to work on, not a qualification.</p>
-          </div>
-          <div class="training__cols">
-            <div class="training__col">
-              <h3 class="mono">Siemens Healthineers Academy</h3>
-              <p class="training__sub">Atellica Solution · clinical chemistry and immunoassay analysers · Nov 2026</p>
-              <ul>
-                <li><a href="docs/siemens-atellica-ci-analyzer.pdf" target="_blank" rel="noopener">CI Analyzer hardware overview</a><span class="mono">30 min</span></li>
-                <li><a href="docs/siemens-atellica-sample-handler.pdf" target="_blank" rel="noopener">Sample handler hardware overview</a><span class="mono">30 min</span></li>
-                <li><a href="docs/siemens-atellica-software-overview.pdf" target="_blank" rel="noopener">Solution software overview</a><span class="mono">20 min</span></li>
-                <li><a href="docs/siemens-atellica-update-130-131.pdf" target="_blank" rel="noopener">Field software update, 1.30 to 1.31.1</a><span class="mono">30 min</span></li>
-              </ul>
-              <p class="training__why">The update module is the one I would talk about: upgrading a live analyser is a change-control problem, not a software one. You schedule the downtime around the lab's workload, revalidate afterwards, re-run quality control before any patient result goes out, and keep a way back if it fails.</p>
-            </div>
-            <div class="training__col">
-              <h3 class="mono">MathWorks</h3>
-              <p class="training__sub">Deep learning in MATLAB for image applications · Oct 2026</p>
-              <ul>
-                <li><a href="docs/mathworks-deep-learning-matlab-image-applications.pdf" target="_blank" rel="noopener">Learning path certificate</a><span class="mono">Path</span></li>
-                <li><a href="docs/mathworks-explore-cnn.pdf" target="_blank" rel="noopener">Explore convolutional neural networks</a><span class="mono">1 hr</span></li>
-                <li><a href="docs/mathworks-tune-training-options.pdf" target="_blank" rel="noopener">Tune deep learning training options</a><span class="mono">1 hr</span></li>
-                <li><a href="docs/mathworks-regression-deep-learning.pdf" target="_blank" rel="noopener">Regression with deep learning</a><span class="mono">30 min</span></li>
-                <li><a href="docs/mathworks-object-detection.pdf" target="_blank" rel="noopener">Object detection with deep learning</a><span class="mono">1 hr</span></li>
-              </ul>
-              <p class="training__why">Taken to get the tooling under my hands before pointing it at medical images. The next step is the part that counts: a model trained on a public imaging set, with a number on held-out data and an honest note on where it fails.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="training" id="aenexz-certificates" data-reveal>
-          <div class="training__head">
-            <span class="idx mono">Aenexz Tech Private Limited</span>
-            <p>Medical coding training and internship. Both completion certificates were issued on 17 November 2026.</p>
-          </div>
-          <div class="training__cols">
-            <div class="training__col">
-              <h3 class="mono">Medical Coding Training</h3>
-              <p class="training__sub">Training program completed in July 2026</p>
-              <ul>
-                <li><a href="docs/aenexz-medical-coding-training.pdf" target="_blank" rel="noopener">Training completion certificate</a><span class="mono">PDF</span></li>
-              </ul>
-              <button class="link" type="button" data-lb data-img="assets/cert-aenexz-training.jpg" data-doc="docs/aenexz-medical-coding-training.pdf" data-title="Medical Coding Training — Aenexz Tech Private Limited">Preview certificate <i></i></button>
-            </div>
-            <div class="training__col">
-              <h3 class="mono">Medical Coding Internship</h3>
-              <p class="training__sub">13 July to 12 October 2026</p>
-              <ul>
-                <li><a href="docs/aenexz-medical-coding-internship.pdf" target="_blank" rel="noopener">Internship completion certificate</a><span class="mono">PDF</span></li>
-              </ul>
-              <button class="link" type="button" data-lb data-img="assets/cert-aenexz-internship.jpg" data-doc="docs/aenexz-medical-coding-internship.pdf" data-title="Medical Coding Internship — Aenexz Tech Private Limited">Preview certificate <i></i></button>
-            </div>
-          </div>
-        </div>
-
-        <div class="paper">
-          <div class="paper__text">
-            <span class="idx mono">On paper</span>
-            <h3>The certificates themselves.</h3>
-            <p><span class="paper__hint--desktop">Hover to fan them out, click any one to read it in full.</span><span class="paper__hint--touch">Swipe through the certificates and tap any one to read it in full.</span> NPTEL certificates carry a roll number and QR code you can verify at nptel.ac.in.</p>
-          </div>
-          <div class="stack" id="stack">
-            <button class="cert" type="button" style="--r0:-14deg;--x0:-120px;--y0:18px;--r1:-18deg;--x1:-250px;--y1:30px" data-lb data-img="assets/cert-isro.jpg" data-doc="docs/bharatiya-antariksh-hackathon-2026.pdf" data-title="Bharatiya Antariksh Hackathon 2026 — ISRO × Hack2skill"><img src="assets/cert-isro.jpg" alt="Bharatiya Antariksh Hackathon 2026 participation certificate" loading="lazy" width="1400" height="1050"></button>
-            <button class="cert cert--tall" type="button" style="--r0:8deg;--x0:130px;--y0:0px;--r1:12deg;--x1:260px;--y1:-10px" data-lb data-img="docs/sahyadri-mri-internship-certificate.jpg" data-doc="docs/sahyadri-mri-internship-certificate.jpg" data-title="Internship Completion — Sahyadri Diagnostic Centre, MRI Department"><img src="docs/sahyadri-mri-internship-certificate.jpg" alt="Sahyadri Diagnostic Centre internship completion certificate" loading="lazy" width="911" height="1280"></button>
-            <button class="cert" type="button" style="--r0:-4deg;--x0:-30px;--y0:-6px;--r1:-6deg;--x1:-80px;--y1:-26px" data-lb data-img="assets/cert-ee.jpg" data-doc="docs/nptel-introduction-to-electrical-engineering.pdf" data-verify="https://nptel.ac.in/noc" data-title="Introduction to Electrical Engineering — NPTEL, IIT Madras"><img src="assets/cert-ee.jpg" alt="NPTEL Introduction to Electrical Engineering certificate" loading="lazy" width="1400" height="1003"></button>
-            <button class="cert" type="button" style="--r0:3deg;--x0:30px;--y0:10px;--r1:4deg;--x1:90px;--y1:20px" data-lb data-img="assets/cert-math.jpg" data-doc="docs/nptel-advanced-engineering-mathematics.pdf" data-verify="https://nptel.ac.in/noc" data-title="Advanced Engineering Mathematics — NPTEL, IIT Kharagpur"><img src="assets/cert-math.jpg" alt="NPTEL Advanced Engineering Mathematics certificate" loading="lazy" width="1400" height="1003"></button>
-            <button class="cert" type="button" style="--r0:11deg;--x0:68px;--y0:-14px;--r1:16deg;--x1:170px;--y1:-34px" data-lb data-img="assets/cert-m3.jpg" data-doc="docs/nptel-matrix-computation.pdf" data-verify="https://nptel.ac.in/noc" data-title="Matrix Computation and its Applications — NPTEL, IIT Madras"><img src="assets/cert-m3.jpg" alt="NPTEL Matrix Computation and its Applications certificate, 96%" loading="lazy" width="1400" height="990"></button>
-            <button class="cert" type="button" style="--r0:-9deg;--x0:-105px;--y0:105px;--r1:-12deg;--x1:-155px;--y1:130px" data-lb data-img="assets/cert-aenexz-training.jpg" data-doc="docs/aenexz-medical-coding-training.pdf" data-title="Medical Coding Training — Aenexz Tech Private Limited"><img src="assets/cert-aenexz-training.jpg" alt="Aenexz Tech medical coding training completion certificate, July 2026" loading="lazy" width="1400" height="991"></button>
-            <button class="cert" type="button" style="--r0:8deg;--x0:110px;--y0:100px;--r1:12deg;--x1:155px;--y1:125px" data-lb data-img="assets/cert-aenexz-internship.jpg" data-doc="docs/aenexz-medical-coding-internship.pdf" data-title="Medical Coding Internship — Aenexz Tech Private Limited"><img src="assets/cert-aenexz-internship.jpg" alt="Aenexz Tech medical coding internship completion certificate, 13 July to 12 October 2026" loading="lazy" width="1400" height="991"></button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= TOOLKIT ================= -->
-    <section class="sec kit" id="toolkit">
-      <div class="wrap sec__grid">
-        <aside class="sec__aside">
-          <span class="idx mono">06</span>
-          <h2 class="sec__label">Toolkit</h2>
-        </aside>
-        <div class="sec__body kit__grid">
-          <div><h3 class="mono">Imaging</h3><p>MRI physics · system components · imaging workflow · MR safety · QA and preventive maintenance</p></div>
-          <div><h3 class="mono">Wearable research</h3><p>Fall detection concepts · motion sensing research · early project notes</p></div>
-          <div><h3 class="mono">Analysis</h3><p>Engineering mathematics · modelling · MATLAB · Python</p></div>
-          <div><h3 class="mono">Software</h3><p>JavaScript · React · TypeScript · Tailwind · Vite · Git and GitHub</p></div>
-          <div><h3 class="mono">Design</h3><p>Interface design · typography · motion · design systems</p></div>
-          <div><h3 class="mono">Documentation</h3><p>Structured technical reports · daily internship logs · concept notes</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= CONTACT ================= -->
-    <section class="sec contact" id="contact">
-      <div class="wrap contact__grid">
-        <div>
-          <span class="idx mono">07</span>
-          <h2 class="contact__title"><span class="line"><span class="split" data-split-scroll>Let's build</span></span><span class="line"><span class="split" data-split-scroll>something that</span></span><span class="line"><span class="split split--acc" data-split-scroll>matters.</span></span></h2>
-          <p class="contact__lede">Medical devices, imaging, embedded systems or R&amp;D — looking for an internship where I can build and learn. Based in Manipal, happy to relocate.</p>
-          <div class="contact__actions">
-            <a class="btn btn--solid" href="mailto:abdulhaq7378@gmail.com" data-magnet>Email me</a>
-            <button class="btn" type="button" id="copyMail" data-magnet>Copy address</button>
-          </div>
-        </div>
-
-        <aside class="rx" id="rx" aria-label="Contact card styled as a prescription">
-          <header class="rx__head">
-            <div><b>Mohammed Abdul Haq</b><span>B.Tech Biomedical Engineering · MIT Manipal</span></div>
-            <span class="mono">Date<br><span id="rxDate">15 Sep 2026</span></span>
-          </header>
-          <p class="rx__for mono">For <span class="ink" data-ink>your team</span></p>
-          <div class="rx__sym" aria-hidden="true">℞</div>
-          <ol class="rx__lines">
-            <li><span class="mono">Take</span><b class="ink" data-ink>1 × biomedical engineering intern</b></li>
-            <li><span class="mono">Good for</span><b class="ink" data-ink>imaging · embedded sensing · R&amp;D</b></li>
-            <li><span class="mono">Directions</span><b class="ink" data-ink>give real problems, expect prototypes</b></li>
-            <li><span class="mono">Refills</span><b class="ink" data-ink>unlimited curiosity</b></li>
-          </ol>
-          <div class="rx__sign"><span class="sig ink" data-ink>Abdul Haq</span><span class="mono">Signature</span></div>
-          <div class="rx__tear">
-            <a href="mailto:abdulhaq7378@gmail.com"><span class="mono">Email</span>abdulhaq7378@gmail.com</a>
-            <a href="tel:+917378456877"><span class="mono">Phone</span>+91 73784 56877</a>
-            <a href="https://www.linkedin.com/in/mohammed-abdul-haq-a0b946321" target="_blank" rel="noopener"><span class="mono">LinkedIn</span>in/mohammed-abdul-haq</a>
-            <a href="https://github.com/abdulhaq7378-hash" target="_blank" rel="noopener"><span class="mono">GitHub</span>abdulhaq7378-hash</a>
-            <p class="rx__fine mono">Not a medical prescription. An engineer's referral.</p>
-          </div>
-        </aside>
-      </div>
-    </section>
-  </main>
-
-  <footer class="foot">
-    <div class="wrap foot__inner mono">
-      <span>© <span id="year">2026</span> Mohammed Abdul Haq</span>
-      <span>Designed and built by hand in Manipal — no templates, no page builders.</span>
-      <a href="#top" data-cursor="Top">Back to top ↑</a>
     </div>
-  </footer>
 
-  <dialog class="lb" id="lb">
-    <button class="lb__close" id="lbClose" type="button" aria-label="Close">×</button>
-    <img id="lbImg" alt="">
-    <div class="lb__bar">
-      <span id="lbTitle" class="mono"></span>
-      <span class="lb__links"><a id="lbDoc" class="link" href="#" target="_blank" rel="noopener">Original document <i></i></a><a id="lbVerify" class="link" href="#" target="_blank" rel="noopener" hidden>Verify at NPTEL <i></i></a></span>
+    <div class="row">
+      <p class="row__when">2024 to now</p>
+      <div class="row__body">
+        <h3>IE Aerospace, MIT Manipal</h3>
+        <p>Working committee in first year, management committee from second year.</p>
+      </div>
     </div>
-  </dialog>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
-  <script src="js/field.js" defer></script>
-  <script src="js/sim.js" defer></script>
-  <script src="js/app.js" defer></script>
+    <div class="row">
+      <p class="row__when">2024 to 2028</p>
+      <div class="row__body">
+        <h3>B.Tech in Biomedical Engineering, MIT Manipal</h3>
+        <p>Before that, Stepping Stones High School in Aurangabad.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================ CERTIFICATES ============================ -->
+<section class="sec" id="certificates">
+  <p class="hand eyebrow">the paperwork</p>
+  <h2>Certificates</h2>
+  <p class="sec__note">Every one of these opens the original document.</p>
+
+  <ul class="certs">
+    <li><a href="docs/nptel-matrix-computation.pdf"><span class="certs__n">Matrix Computation and its Applications</span><span class="certs__w">NPTEL, IIT Madras</span><span class="certs__s certs__s--top">96%, Gold, top 1%</span></a></li>
+    <li><a href="docs/nptel-advanced-engineering-mathematics.pdf"><span class="certs__n">Advanced Engineering Mathematics</span><span class="certs__w">NPTEL, IIT Kharagpur</span><span class="certs__s certs__s--top">91%, Elite and Gold, top 1%</span></a></li>
+    <li><a href="docs/nptel-introduction-to-electrical-engineering.pdf"><span class="certs__n">Introduction to Electrical Engineering</span><span class="certs__w">NPTEL, IIT Madras</span><span class="certs__s">75%, Elite and Silver</span></a></li>
+    <li><a href="docs/mathworks-deep-learning-matlab-image-applications.pdf"><span class="certs__n">Deep Learning in MATLAB for Image Applications</span><span class="certs__w">MathWorks</span><span class="certs__s"></span></a></li>
+    <li><a href="docs/mathworks-explore-cnn.pdf"><span class="certs__n">Explore Convolutional Neural Networks</span><span class="certs__w">MathWorks</span><span class="certs__s"></span></a></li>
+    <li><a href="docs/mathworks-tune-training-options.pdf"><span class="certs__n">Tune Deep Learning Training Options</span><span class="certs__w">MathWorks</span><span class="certs__s"></span></a></li>
+    <li><a href="docs/mathworks-regression-deep-learning.pdf"><span class="certs__n">Regression with Deep Learning</span><span class="certs__w">MathWorks</span><span class="certs__s"></span></a></li>
+    <li><a href="docs/mathworks-object-detection.pdf"><span class="certs__n">Object Detection with Deep Learning</span><span class="certs__w">MathWorks</span><span class="certs__s"></span></a></li>
+    <li><a href="docs/siemens-atellica-ci-analyzer.pdf"><span class="certs__n">Atellica CI Analyzer hardware</span><span class="certs__w">Siemens Healthineers</span><span class="certs__s"></span></a></li>
+    <li><a href="docs/siemens-atellica-sample-handler.pdf"><span class="certs__n">Atellica Sample Handler hardware</span><span class="certs__w">Siemens Healthineers</span><span class="certs__s"></span></a></li>
+    <li><a href="docs/siemens-atellica-software-overview.pdf"><span class="certs__n">Atellica Solution software</span><span class="certs__w">Siemens Healthineers</span><span class="certs__s"></span></a></li>
+    <li><a href="docs/siemens-atellica-update-130-131.pdf"><span class="certs__n">Atellica software update 1.30 to 1.31</span><span class="certs__w">Siemens Healthineers</span><span class="certs__s"></span></a></li>
+    <li><a href="docs/bharatiya-antariksh-hackathon-2026.pdf"><span class="certs__n">Bharatiya Antariksh Hackathon 2026</span><span class="certs__w">ISRO and Hack2skill</span><span class="certs__s"></span></a></li>
+  </ul>
+</section>
+
+<!-- ============================ CONTACT ============================ -->
+<section class="sec contact" id="contact">
+  <div class="contact__box">
+    <p class="hand eyebrow eyebrow--light">say hello</p>
+    <h2>Looking for an internship in healthcare technology, medical devices or software.</h2>
+    <p class="contact__links">
+      <a href="mailto:abdulhaq7378@gmail.com">abdulhaq7378@gmail.com</a>
+      <a href="tel:+917378456877">+91 73784 56877</a>
+      <a href="https://www.linkedin.com/in/mohammed-abdul-haq-a0b946321">LinkedIn</a>
+      <a href="https://github.com/abdulhaq7378-hash">GitHub</a>
+      <a href="docs/mohammed-abdul-haq-cv.pdf">My CV</a>
+    </p>
+    <p class="contact__where">I live in Manipal, Karnataka, and speak English, Hindi, Urdu and
+    some Marathi.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>Mohammed Abdul Haq</p>
+  <p>Manipal, Karnataka</p>
+</footer>
+
 </body>
 </html>
